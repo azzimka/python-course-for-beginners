@@ -12,6 +12,7 @@
 | 6 | Словари (dict) | [lesson.md](lesson-6/lesson.md) | [homework.md](lesson-6/homework.md) |
 | 7.1 | Цикл for и range(start, stop) | [part-1.md](lesson-7/part-1.md) | [homework.md](lesson-7/homework.md) |
 | 7.2 | Перебор списков и словарей | [part-2.md](lesson-7/part-2.md) | [Задания](lesson-7/part-2.md#9-задания-со-словарём-пользователей) |
+| 8 | Управление циклами (break, continue) и цикл while | [lesson.md](lesson-8/lesson.md) | — |
 
 <!-- Новые уроки: скопируй папку lesson-1, переименуй (lesson-2, lesson-3, ...),
      заполни файлы (lesson.md и homework.md) и добавь строку в таблицу выше -->

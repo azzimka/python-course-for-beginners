@@ -4,4 +4,5 @@ __pycache__/
 
 # macOS
 .DS_Store
+Icon*
 users.py
