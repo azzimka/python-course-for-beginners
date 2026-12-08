@@ -6,3 +6,10 @@ __pycache__/
 .DS_Store
 Icon*
 users.py
+
+
+/month-2/lesson-*/main.py
+/month-2/lesson-*/fibo.py
+/month-2/lesson-*/test.py
+
+
